@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CiviKids - Learn Civic Sense</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <nav>
+        <h1>🌟 CivicKids</h1>
+        <div class="nav-buttons">
+            <button onclick="showSection('home')">Home</button>
+            <button onclick="showSection('lessons')">Lessons</button>
+            <button onclick="showSection('dashboard')">Dashboard</button>
+            <button onclick="showSection('about')">About</button>
+
+            <a href="signup.html"><button>Signup</button></a>
+            <a href="contact.html"><button>Developer</button></a>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="active">
+
+        <div class="center-box">
+            <h2>🎨 Learn Civic Sense the Fun Way!</h2>
+            <p>Games 🎮 | Quizzes 🧠 | Lessons 📚 | Rewards 🏆</p>
+        </div>
+
+        <div class="card-container">
+            <div class="card" onclick="startGame()">🎮 Play Game</div>
+            <div class="card" onclick="startQuiz()">🧠 Take Quiz</div>
+            <div class="card" onclick="showSection('lessons')">📚 Start Learning</div>
+        </div>
+
+        <h2 style="margin-top:40px;">🎮 Featured Games</h2>
+        <div class="card-container">
+            <div class="card" onclick="trafficGame()">🚦 Traffic Hero</div>
+            <div class="card" onclick="cleanGame()">🗑 Clean City</div>
+            <div class="card" onclick="waterGame()">🚰 Save Water</div>
+            <div class="card" onclick="helmetGame()">🪖 Helmet Safety</div>
+            <div class="card" onclick="recycleGame()">♻ Recycle Sort</div>
+        </div>
+
+        <div id="gameArea"></div>
+
+        <h2 style="margin-top:40px;">🧠 Quick Quiz Challenge</h2>
+        <div class="quiz-box">
+            <p id="homeQuizQuestion">Loading...</p>
+            <div id="homeQuizOptions"></div>
+        </div>
+
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz">
+        <div class="quiz-box">
+            <h2>🧠 Civic Quiz</h2>
+            <p id="question"></p>
+            <div id="options"></div>
+            <p id="quizScore"></p>
+        </div>
+    </section>
+
+    <!-- LESSONS -->
+    <section id="lessons">
+        <div class="center-box">
+            <h2>📚 100+ Civic Sense Lessons</h2>
+            <p>Explore and learn good habits daily!</p>
+        </div>
+        <div class="card-container" id="lessonContainer"></div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard">
+        <div class="center-box">
+            <h2>📊 Dashboard</h2>
+            <p>⭐ Points: <span id="points">0</span></p>
+            <p>🏆 Badges: <span id="badges">0</span></p>
+            <button onclick="downloadCertificate()">🎓 Download Certificate</button>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="center-box">
+            <h2>🌍 About CiviKids</h2>
+            <p>This platform teaches children civic responsibility through games, quizzes and lessons.</p>
+        </div>
+    </section>
+
+    <footer>
+        🌟 CiviKids © 2026 | Learn Civic Sense the Fun Way 🌍
+    </footer>
+
+    <script src="script/script.js"></script>
+</body>
+
+</html>
